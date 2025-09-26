@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luscious Green Farm — Home</title>
+  <meta name="description" content="Luscious Green Farm — sustainable, verdant, and welcoming. A concept site built with Tailwind CSS." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* subtle custom styles */
+    .hero-bg {
+      background-image: linear-gradient(180deg, rgba(6,95,70,0.55), rgba(16,185,129,0.18)), url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    .card-glow { box-shadow: 0 10px 30px rgba(16,185,129,0.08); }
+    .leaf { transform: rotate(-12deg); }
+  </style>
+</head>
+<body class="antialiased text-slate-800 bg-gradient-to-b from-green-50 via-white to-green-50">
+  <!-- NAV -->
+  <header class="sticky top-0 z-40 bg-white/60 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-emerald-600 to-green-400 flex items-center justify-center text-white font-bold">LG</div>
+        <span class="font-semibold text-lg">Luscious Green Farm</span>
+      </a>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#about" class="hover:text-emerald-700">About</a>
+        <a href="#produce" class="hover:text-emerald-700">Produce</a>
+        <a href="#gallery" class="hover:text-emerald-700">Gallery</a>
+        <a href="#visit" class="hover:text-emerald-700">Visit</a>
+        <a href="#contact" class="rounded-md px-4 py-2 bg-emerald-600 text-white shadow hover:bg-emerald-500">Get in Touch</a>
+      </nav>
+      <button class="md:hidden p-2 rounded bg-white border shadow-sm" aria-label="open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-bg min-h-[60vh] flex items-center">
+    <div class="max-w-6xl mx-auto px-6 py-24 flex flex-col md:flex-row items-center gap-8">
+      <div class="md:w-1/2 text-white">
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Luscious Green Farm</h1>
+        <p class="mt-4 text-lg md:text-xl max-w-xl">Sustainably grown produce, regenerative practices, and community experiences — a retreat where the land breathes and people reconnect with nature.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="#visit" class="inline-block rounded-md bg-white/90 text-emerald-700 px-5 py-3 font-medium shadow hover:bg-white">Plan a Visit</a>
+          <a href="#produce" class="inline-block rounded-md border border-white/60 px-5 py-3 font-medium hover:bg-white/10">Our Produce</a>
+        </div>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <div class="w-80 h-56 card-glow rounded-2xl overflow-hidden bg-white/40 backdrop-blur-sm p-4">
+          <img src="https://images.unsplash.com/photo-1524594154902-6c2b7e6f0b06?auto=format&fit=crop&w=800&q=60" alt="farm basket" class="w-full h-full object-cover rounded-lg" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-bold">What we do</h2>
+        <p class="mt-4 text-slate-600">Luscious Green Farm is a boutique regenerative farm focused on organic vegetables, orchard fruits, and edible flowers. Using compost-first methods and water-wise systems, we grow nutrient-dense produce while restoring soils and supporting biodiversity.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-3 text-sm text-slate-700">
+          <li class="flex items-start gap-3"><span class="text-emerald-600">●</span> Organic vegetables</li>
+          <li class="flex items-start gap-3"><span class="text-emerald-600">●</span> Seasonal orchards</li>
+          <li class="flex items-start gap-3"><span class="text-emerald-600">●</span> Farm tours & workshops</li>
+          <li class="flex items-start gap-3"><span class="text-emerald-600">●</span> CSA & local markets</li>
+        </ul>
+      </div>
+      <div>
+        <div class="rounded-xl overflow-hidden shadow-lg">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1200&q=70" alt="green fields" class="w-full h-72 object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES / PRODUCE -->
+  <section id="produce" class="bg-white py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-2xl font-semibold">Fresh from the Field</h3>
+      <p class="mt-2 text-slate-600">Harvested with care — available seasonally through our farm stand and weekly boxes.</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- card -->
+        <article class="p-4 rounded-xl border card-glow bg-gradient-to-b from-white to-emerald-50">
+          <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=800&q=60" alt="leafy greens" class="w-full h-36 object-cover rounded-md" />
+          <h4 class="mt-3 font-semibold">Leafy Greens</h4>
+          <p class="mt-1 text-sm text-slate-600">Spinach, lettuce, arugula — tender and freshly cut.</p>
+        </article>
+
+        <article class="p-4 rounded-xl border card-glow bg-gradient-to-b from-white to-emerald-50">
+          <img src="https://images.unsplash.com/photo-1510627498534-cf7e9002facc?auto=format&fit=crop&w=800&q=60" alt="tomatoes" class="w-full h-36 object-cover rounded-md" />
+          <h4 class="mt-3 font-semibold">Vine Tomatoes</h4>
+          <p class="mt-1 text-sm text-slate-600">Sun-ripened, perfect for salads and sauces.</p>
+        </article>
+
+        <article class="p-4 rounded-xl border card-glow bg-gradient-to-b from-white to-amber-50">
+          <img src="https://images.unsplash.com/photo-1502741126161-b048400d8b62?auto=format&fit=crop&w=800&q=60" alt="oranges" class="w-full h-36 object-cover rounded-md" />
+          <h4 class="mt-3 font-semibold">Citrus Orchard</h4>
+          <p class="mt-1 text-sm text-slate-600">Oranges & calamansi — bright and fragrant.</p>
+        </article>
+
+        <article class="p-4 rounded-xl border card-glow bg-gradient-to-b from-white to-pink-50">
+          <img src="https://images.unsplash.com/photo-1506619216599-9d16a6fefb3c?auto=format&fit=crop&w=800&q=60" alt="flowers" class="w-full h-36 object-cover rounded-md" />
+          <h4 class="mt-3 font-semibold">Edible Flowers</h4>
+          <p class="mt-1 text-sm text-slate-600">Add color and flavor to your dishes.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="max-w-6xl mx-auto px-6 py-16">
+    <h3 class="text-2xl font-semibold">Gallery</h3>
+    <p class="mt-2 text-slate-600">A peek at daily life on the farm.</p>
+    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=900&q=60" alt="fields" class="w-full h-56 object-cover rounded-lg" />
+      <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=900&q=60" alt="farmers" class="w-full h-56 object-cover rounded-lg" />
+      <img src="https://images.unsplash.com/photo-1509592149238-5ecf97b2e71f?auto=format&fit=crop&w=900&q=60" alt="produce" class="w-full h-56 object-cover rounded-lg" />
+    </div>
+  </section>
+
+  <!-- VISIT / CTA -->
+  <section id="visit" class="bg-emerald-600 text-white py-12">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-2xl font-bold">Plan your visit</h3>
+        <p class="mt-2 text-white/90">Join a weekend tour, pick-your-own sessions, or a guided workshop on regenerative gardening.</p>
+      </div>
+      <div class="flex gap-4">
+        <a href="#contact" class="rounded-md bg-white text-emerald-700 px-5 py-3 font-semibold">Book a Tour</a>
+        <a href="#" class="rounded-md border border-white/60 px-5 py-3">View Calendar</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl font-semibold">Get in touch</h3>
+        <p class="mt-2 text-slate-600">Questions about produce, events, or partnerships? Send us a message.</p>
+        <dl class="mt-6 text-sm text-slate-700 space-y-3">
+          <div><dt class="font-semibold">Address</dt><dd class="text-slate-600">Brgy. Greenridge, Luscious Valley</dd></div>
+          <div><dt class="font-semibold">Phone</dt><dd class="text-slate-600">+63 912 345 6789</dd></div>
+          <div><dt class="font-semibold">Email</dt><dd class="text-slate-600">hello@lusciousgreen.farm</dd></div>
+        </dl>
+      </div>
+      <form class="space-y-4 bg-white rounded-lg p-6 shadow">
+        <div>
+          <label class="block text-sm font-medium">Name</label>
+          <input class="mt-1 w-full rounded-md border px-3 py-2" placeholder="Your name" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium">Email</label>
+          <input class="mt-1 w-full rounded-md border px-3 py-2" placeholder="you@example.com" />
+        </div>
+        <div>
+          <label class="block text-sm font-medium">Message</label>
+          <textarea class="mt-1 w-full rounded-md border px-3 py-2" rows="4" placeholder="How can we help?"></textarea>
+        </div>
+        <div class="text-right">
+          <button type="button" class="rounded-md bg-emerald-600 text-white px-5 py-2 font-semibold">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-white border-t py-8">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-slate-600">
+      <p>© <strong>Luscious Green Farm</strong> — Regenerative & Organic</p>
+      <div class="flex gap-4">
+        <a href="#" class="hover:text-emerald-700">Privacy</a>
+        <a href="#" class="hover:text-emerald-700">Terms</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
